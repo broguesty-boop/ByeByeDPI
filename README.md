@@ -9,6 +9,12 @@
     <a href="README-tr.md">Türkçe</a>
   </p>
   <p>
+    <b>Сборка для Казахстана:</b>
+    <a href="https://github.com/broguesty-boop/ByeByeDPI/releases/tag/v2.0.0-kz">DPI Bypass KZ 2.0.0</a>
+    — локальный обход DPI без root и без внешнего сервера.
+    <a href="README-KZ.md">Инструкция</a>
+  </p>
+  <p>
     <a href="https://github.com/romanvht/ByeByeDPI/releases/latest"><img src="https://img.shields.io/github/v/release/romanvht/ByeByeDPI" alt="Latest Release" /></a>
     <a href="https://github.com/romanvht/ByeByeDPI/releases"><img src="https://img.shields.io/github/downloads/romanvht/ByeByeDPI/total" alt="Downloads" /></a>
     <a href="https://github.com/romanvht/ByeByeDPI/blob/master/LICENSE"><img src="https://img.shields.io/github/license/romanvht/ByeByeDPI" alt="License" /></a>
