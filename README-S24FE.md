@@ -1,5 +1,8 @@
 # DPI Bypass KZ — отдельная сборка для Samsung Galaxy S24 FE
 
+Релиз: [v2.0.0-kz-s24fe](https://github.com/broguesty-boop/ByeByeDPI/releases/tag/v2.0.0-kz-s24fe).
+
+
 Package: `io.github.broguesty.byebyedpi.s24fe`  
 Название в лаунчере: **DPI Bypass KZ**  
 Версия: `2.0.0-kz-s24fe` (versionCode 2001)  
