@@ -17,12 +17,12 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "io.github.broguesty.byebyedpi"
+        applicationId = "io.github.broguesty.byebyedpi.s24fe"
         minSdk = 21
         //noinspection OldTargetApi
         targetSdk = 34
-        versionCode = 2000
-        versionName = "2.0.0-kz"
+        versionCode = 2001
+        versionName = "2.0.0-kz-s24fe"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 

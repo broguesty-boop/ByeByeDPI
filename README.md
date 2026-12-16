@@ -12,7 +12,9 @@
     <b>Сборка для Казахстана:</b>
     <a href="https://github.com/broguesty-boop/ByeByeDPI/releases/tag/v2.0.0-kz">DPI Bypass KZ 2.0.0</a>
     — локальный обход DPI без root и без внешнего сервера.
-    <a href="README-KZ.md">Инструкция</a>
+    <a href="README-KZ.md">Инструкция</a> |
+    <a href="https://github.com/broguesty-boop/ByeByeDPI/releases/tag/v2.0.0-kz-s24fe">S24 FE, отдельный package</a>
+    (<a href="README-S24FE.md">инструкция</a>)
   </p>
   <p>
     <a href="https://github.com/romanvht/ByeByeDPI/releases/latest"><img src="https://img.shields.io/github/v/release/romanvht/ByeByeDPI" alt="Latest Release" /></a>
